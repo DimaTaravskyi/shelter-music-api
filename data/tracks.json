@@ -1,0 +1,43 @@
+{
+    "LO-FI": [
+        {
+            "name": "Shadows of Tokyo",
+            "author": "Midnight Dricat",
+            "file": "Midnight Dricat - Shadows of Tokyo.mp3"
+        },
+        {
+            "name": "Rainy Night",
+            "author": "Lofi Girl",
+            "file": "Lofi Girl - Rainy Night.mp3"
+        }
+    ],
+    "PHONK": [
+        {
+            "name": "GigaChad Theme",
+            "author": "g3ox_em",
+            "file": "g3ox_em - GigaChad Theme.mp3"
+        },
+        {
+            "name": "Murder in My Mind",
+            "author": "KORDHELL",
+            "file": "KORDHELL - Murder in My Mind.mp3"
+        },
+        {
+            "name": "NO BATIDAO",
+            "author": "ZXKAI",
+            "file": "ZXKAI - NO BATIDAO.mp3"
+        },
+        {
+            "name": "CARAMEL JESTER",
+            "author": "UMBRELLA",
+            "file": "UMBRELLA - CARAMEL JESTER.mp3"
+        }
+    ],
+    "SYNTHWAVE": [
+        {
+            "name": "Resonance",
+            "author": "Home",
+            "file": "Home - Resonance.mp3"
+        }
+    ]
+}
